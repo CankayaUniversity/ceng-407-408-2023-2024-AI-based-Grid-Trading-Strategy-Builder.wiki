@@ -17,6 +17,8 @@ Welcome to the ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder wik
 
 ## Project Work Plan
 
+[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/Project-Work-Plan)
+
 ## Literature Review
 
 [AI Based Grid Trading Strategy Builder Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review)
