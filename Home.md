@@ -1,0 +1,28 @@
+Welcome to the ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder wiki!
+
+# Info
+
+## Advisor
+***
+* [Dr. Faris Serdar Taşel](http://www.cankaya.edu.tr/arama/cv_en/LecturerFarisSerdarTAŞEL.html)
+
+## Team Members
+***
+* [Ali Kerem Demir](https://github.com/keremdemirr) 202011404
+* [Aydolu Konca](https://github.com/aydolukonca) 202011402
+* [Erdem Demirtaş](https://github.com/erdemirtas) 202011406
+* [Ezgi Keten](https://github.com/ezgiketen) 201911204
+
+# Contents
+
+## Project Work Plan
+
+## Literature Review
+
+## Project Web Page
+
+## Software Requirement Specification
+
+## Software Design Description
+
+## Project Report (CENG407)
