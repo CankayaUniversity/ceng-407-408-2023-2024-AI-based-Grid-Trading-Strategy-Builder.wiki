@@ -403,12 +403,15 @@ xmlns="http://www.w3.org/TR/REC-html40">
 [29] | H. Song ve S. Yam, "An Empirical Analysis of Cryptocurrency Perpetual Swaps," https://ssrn.com/abstract=3477270
 [30] | Binance Academy, "Introduction to Perpetual Futures Contracts," https://academy.binance.com/en/articles/introduction-to-perpetual-futures-contracts
 [31] | A. Darr, "A Comprehensive Guide to Perpetual Swaps: A New Derivative Product," Medium, https://medium.com/ledgerx/a-comprehensive-guide-to-perpetual-swaps-a-new-derivative-product-652e0e1d6a2d
-[32] |
-[32] |
-[32] |
-[32] |
-[32] |
-[32] |
-[32] |
-
+[32] | DevTeam. "Build a Crypto Trading Bot." DevTeam.Space. Available: https://www.devteam.space/blog/build-a-crypto-trading-bot/
+[33] | Shankar, Rakesh. "How to Code Your Own Algo Trading Robot." Investopedia. Available: https://www.investopedia.com/articles/active-trading/081315/how-code-your-own-algo-trading-robot.asp
+[34] | Financial Modelling & Algorithmic Trading. "How to Build a Trading Bot." YouTube. Available: https://www.youtube.com/watch?v=WcfKaZL4vpA
+[35] | Yellow Systems. "How to Build a Trading Bot." Yellow Systems Blog. Available: https://yellow.systems/blog/how-to-build-a-trading-bot
+[36] | Trality. "Build Python Trading Bot." Trality Blog. Available: https://www.trality.com/blog/build-python-trading-bot
+[37] | Procoders. "How to Create a Crypto Trading Bot." Procoders Blog. Available: https://procoders.tech/blog/how-to-create-a-crypto-trading-bot
+[38] | ActiveState. "How to Build an Algorithmic Trading Bot." ActiveState Blog. Available: https://www.activestate.com/blog/how-to-build-an-algorithmic-trading-bot
+[39] | FreqTrade. "FreqTrade Github Repository." GitHub. Available: https://github.com/freqtrade/freqtrade
+[40] | Gazbert. "Bxbot Github Repository." GitHub. Available: https://github.com/gazbert/bxbot
+[41] | Conor19w. "Binance Futures Trading Bot Github Repository." GitHub. Available: https://github.com/conor19w/Binance-Futures-Trading-Bot
+[42] | Brndnmtthws. "Optimal Buy CBPRO Github Repository." GitHub. Available: https://github.com/brndnmtthws/optimal-buy-cbpro
 </html>
