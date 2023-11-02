@@ -8,6 +8,61 @@
 
 ## Stock Markets
 
+WHAT ARE ORDER BOOKS?
+An order book is an electronic list of orders to buy and sell assets. It lists the prices buyers and sellers are willing to pay and how many orders were placed for a given price. In other words, it is used to understand the market demand and price movements of a financial asset. It shows the supply and demand in the market. It also increases market transparency and helps investors make more informed decisions. It is constantly updated simultaneously. It also provides a record of past transactions. Some participants may choose to remain anonymous. Order books are also known as “Continuous Book”.
+
+Charts that provide information about the past and current state of the market are also used with the order book. With order books, you can see which brokerage firms are buying and selling stocks. It can determine whether the market is driven by individual investors or institutions. The order book can show order imbalances, giving clues to the short-term movements of stocks. For example, if there is a large imbalance between buy orders and sell orders, it could indicate a strong move in the stock. Traders can help identify a stock's potential support and resistance levels by using the order book.
+
+Buy (Bid) Orders: We can also call purchase orders as offers. Buy orders are placed at a price below the current price of the asset. This is the section that contains buyer information, including the amount desired to be purchased.
+Sell (Ask) Orders: This is the section that contains the locations of people who are willing to sell all offers or requested prices. Sell orders are usually placed at a price above the current price of the asset.
+Order History: This is the section that shows all transactions that took place in the past.
+
+There are different ways to place buy or sell orders for cryptocurrencies, and it is important to understand how each one works.
+There are various types of trading that help investors take advantage of volatility or hedge against market shocks. 
+
+WHAT ARE THE ORDER TYPES ?
+MARKET ORDER
+What is the market price at which a share is currently traded, that is, the current price it has. Market orders provide immediate buying and selling at the current price, but require liquidity to be executed. Investors generally prefer to place market orders if they want their transactions to be executed very quickly. Share prices are highly variable, positively or negatively, within seconds. When the trading volume is not too high, trading can be done quickly and simply. Market orders are not recommended for trading high volume stocks, futures or ETFs. So, what could go wrong? Since the market price may be very variable in case of sudden price movements, your order may be executed at a price you do not want. There may be risks such as buying at a higher price or selling at a cheaper price.
+
+LIMIT ORDER
+In this order type, we aim to buy low and sell high, targeting the price we expect the stock to reach. We cannot place a buy order more expensive or a sell order cheaper than the market price. It allows you to place an order at the price and quantity you want to buy or sell an asset. When placing a limit buy order, this order is placed at the lowest price the stock is expected to reach. Thus, they aim to buy shares at the cheapest price. When placing a limit sell order, this order is placed at the highest price the stock is expected to reach. This time, it aims to make the highest profit by selling its shares at the highest price. However, in order for an order to be executed, a buyer and a seller are needed. If there are not enough stocks in the market to qualify for a limit order, it may be executed partially or not at all. The price of your stock may never reach the limit price level you set. So there is no guarantee that limit orders will be executed.
+
+STOP ORDER
+This order type aims to minimize the risk of loss by adhering to trading strategies. We can buy at a higher price or sell at a lower price. The investor's expectation is that the stock price will continue its movement in the same direction after passing the stop level. Investors set a "stop price" condition for the execution of buy-sell orders at the market price. Thus, for orders to be executed, the stock must reach or exceed the stop price level. When the share price reaches the stop price level, a buy or sell order at the market price becomes active. It is used to place a sell order to reduce the loss if the price falls, or to place a buy order to avoid missing the opportunity if the price rises. Stop order aims to reduce the risk in cases where you cannot follow the market. Once you place the stop order, you do not need to follow it because it occurs automatically after the price of the stock reaches the stop price level you set.
+STOP LIMIT ORDER
+A stop limit order is similar to a stop order with a small difference. When the stop price condition is met, our buy-sell order becomes active not at the market price, but at the limit price we determine. Investors do not aim for the stock to continue uninterrupted when it reaches the stop price level, but for it to continue its previous movement after changing direction. As with the limit order, if the price of the stock does not reach the limit price level or cannot find enough buyers and sellers at that level, your limit order may not be executed.
+
+TRAILING ORDER 
+In the trailing order type, the investor can sell the stock at the highest price it will reach or buy it at the lowest price it falls. It ensures that trading remains open if prices move in the direction targeted by the investor. In other words, it locks the investor's profit. Your sell order follows the rising stock, and your buy order follows the falling stock. Thus, it aims to sell at the highest and buy at the lowest. If the price of the stock reverses the direction of earnings, the order remains fixed in place. In other words, it executes the sell order by closing the following distance for a stock that has stopped rising and started to fall. Investors' goal is to maximize their profits. Traders do not need to manually move the stop point. Since the stop point is set, it moves automatically. The point to be careful is not to set it too far or too close to the market price. Because if it is too far, there may be unnecessary losses; if it is too close, the transaction may be closed before making a profit.
+
+HISTORY OF BITCOIN
+Bitcoin emerged as the first cryptocurrency in 2008.
+The idea of having a digital currency has always existed and there have been many attempts to produce it. Many faced the problem of double spending. A digital asset must be usable only once to prevent copying and counterfeiting.
+More than 10 years before cryptocurrencies, the concept was introduced by computer engineer Wei Dai. In 1998, he published an article discussing “B-money.” He discussed the idea of a digital currency that could be sent under a digital pseudonym. In the same year, Nick Szabo (blockchain pioneer) conceived another initiative called Bit Gold. Bit Gold thought about creating a decentralized digital currency in the same way. Szabo's idea stemmed from inefficiencies in the traditional financial system, such as requiring metal to create coins and reducing the amount of trust required to create transactions. Both were never officially launched but were part of the inspiration behind Bitcoin.
+
+BIRTH OF BITCOIN
+Satoshi Nakamoto published the whitepaper titled: Peer-to-Peer Electronic Cash System, which explains the functionality of the blockchain network. He mined the first Bitcoin block (also known as the genesis block) in early 2009 and sent the first successful Bitcoin transaction to developer Hal Finney. A year later, programmer Laszlo Hanyecz made the first recorded real purchase with Bitcoin when he purchased Papa John's pizzas for 10,000 BTC. This event is celebrated as "Bitcoin Pizza Day" every year on May 22.
+
+CRYPTO MARKET HISTORY 
+After Bitcoin emerged as the first cryptocurrency, platforms were required to trade them. In March 2010, the first cryptocurrency exchange, bitcoinmarket.com, appeared (it no longer exists). Following this, Mt.Gox was also released in July of the same year.
+From 2011 to 2013, Bitcoin managed to reach parity with the US Dollar in February. Meanwhile, several rival cryptocurrencies have emerged. As of May 2013, there were 10 digital assets in the cryptocurrency market, including Litecoin.
+
+WHAT ARE CRYPTOCURRENCY EXCHANGES ?
+It is when users exchange cryptocurrencies (including fiat and digital currencies) for other assets. In short, it is used as an intermediary between the seller and the buyer. It also makes it easier to make money through trading fees and commissions. For example, you can trade $100 with one Bitcoin of the same value. You can then sell it for Ethereum of equivalent value.
+
+
+
+
+MT. GOX
+As the value of Bitcoin increased, hacking began. Mt.Gox was first attacked in June 2011. At that time, 2,000 BTC (worth around $30,000) was stolen. Mt.Gox became the largest cryptocurrency exchange, processing 70% of all Bitcoin transactions in 2013. But in 2014, Mt.Gox became the first major cryptocurrency exchange to have 850,000 BTC stolen from it. It is the biggest BTC theft in Bitcoin history. Its value at that time was $460,000,000. Following this, the price of bitcoin fell by 50% and did not reach its initial value until late 2016. Fortunately, we can now safely buy BTC and send and receive it with our Bitcoin wallet.
+
+THODEX
+Thodex is Turkey's first global exchange that mediates the buying and selling of cryptocurrencies. It was founded in 2017 by Faruk Fatih Özer under the name Koineks. Globale changed its name to Thodex when entering the market. In 2018, he established Turkey's first Bitcoin ATM in Istanbul's Nişantaşı district. In 2019, the company increased the number of cryptocurrencies it offers to 18. In 2020, it became the first cryptocurrency exchange from Turkey to open to the global market.
+
+Binance
+Binance is a cryptocurrency platform introduced in 2017. Although it started as a simple crypto exchange, it grew rapidly after its launch in 2017. Binance reached more than 3 million users in the first six months. Founders Yi He and Changpeng Zhao designed this platform to be suitable for trading more than 200 cryptocurrencies.
+Binance is one of the largest cryptocurrency exchanges in the world due to its transaction volume. It has its own cryptocurrency, Binance Coin (BNB). Investors can use the token to access the platform's services and trade other cryptocurrencies.
+
 ## Derivatives Market
 Definition, Structure, and Functioning of Future Markets
 
