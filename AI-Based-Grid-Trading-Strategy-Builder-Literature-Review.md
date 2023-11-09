@@ -14,8 +14,6 @@ Spot markets have a history dating back to ancient civilizations where people tr
 
 The first spot market for trading shares was established in Amsterdam in the 17th century. The Amsterdam Stock Exchange was the world's first stock exchange to allow trading in stocks and bonds. Later, spot markets began to emerge in other financial centers.
 
-Technological advances, globalization and the increase in capital movements have made spot markets more accessible. These developments increased the trading volume of investors in spot markets.
-
 #### Technical Terms in the Spot Market
 * **Spot Price:** It is the instant buying and selling price of an asset.
 * **Bid Price:** It is the price that an investor who wants to buy an asset agrees to pay.
