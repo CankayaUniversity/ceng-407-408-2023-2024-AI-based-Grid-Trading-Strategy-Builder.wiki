@@ -11,7 +11,7 @@
 ### What are spot markets?
 Spot markets are markets where the buying or selling of financial assets takes place instantly at the latest price. Also known as the cash market.
 
-### Historical Evolution of Spot Markets?
+### Historical Evolution of Spot Markets
 Spot markets have a history dating back to ancient civilizations where people traded goods for immediate delivery. Commodities such as precious metals such as gold and silver, agricultural products, energy products and industrial metals are traded in spot markets. The foreign exchange market is also an important part of spot markets.
 
 The first spot market for trading shares was established in Amsterdam in the 17th century. The Amsterdam Stock Exchange was the world's first stock exchange to allow trading in stocks and bonds. Later, spot markets began to emerge in other financial centers.
