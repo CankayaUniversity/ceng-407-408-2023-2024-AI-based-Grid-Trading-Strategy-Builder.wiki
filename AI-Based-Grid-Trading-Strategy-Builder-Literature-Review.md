@@ -17,14 +17,14 @@ The first spot market for trading shares was established in Amsterdam in the 17t
 Technological advances, globalization and the increase in capital movements have made spot markets more accessible. These developments increased the trading volume of investors in spot markets.
 
 ### Technical Terms in the Spot Market
-* **Spot Price:** It is the instant buying and selling price of an asset.
-* **Bid Price:** It is the price that an investor who wants to buy an asset agrees to pay.
-* **Ask Price:** It is the price that an investor who wants to sell an asset agrees to buy.
-* **Spread:** It is the difference between the buying price and the selling price.
-* **Marginal Buying/Selling:** It is a buying-selling transaction carried out at the current price of an asset.
-* **Liquidity:** The degree to which an asset can be easily bought and sold in the spot market.
-* **T+1, T+2, T+3:** Refers to post-transaction clearing periods. T+1 means that the settlement will take place one day after the day the transaction takes place, and T+2 means that the settlement will take place two days after the day the transaction takes place.
-* **Settlement Date:** It refers to the date on which a transaction will be financially settled.
+**Spot Price:** It is the instant buying and selling price of an asset.
+**Bid Price:** It is the price that an investor who wants to buy an asset agrees to pay.
+**Ask Price:** It is the price that an investor who wants to sell an asset agrees to buy.
+**Spread:** It is the difference between the buying price and the selling price.
+**Marginal Buying/Selling:** It is a buying-selling transaction carried out at the current price of an asset.
+**Liquidity:** The degree to which an asset can be easily bought and sold in the spot market.
+**T+1, T+2, T+3:** Refers to post-transaction clearing periods. T+1 means that the settlement will take place one day after the day the transaction takes place, and T+2 means that the settlement will take place two days after the day the transaction takes place.
+**Settlement Date:** It refers to the date on which a transaction will be financially settled.
 
 ## Order Types
 
