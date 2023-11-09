@@ -278,7 +278,7 @@ Grid trading is a well-established trading strategy that has gained popularity a
 
 Grid trading has a rich history dating back to manual trading strategies. It evolved from early attempts to exploit market fluctuations by traders who sought a systematic approach to trading. The progression from manual methods to automated grid trading systems represents a significant development in the strategy's evolution.
 
-### Key Concepts:
+### Key Concepts
 Grid trading is based on a set of fundamental concepts that are essential to understanding how this trading strategy operates effectively. These key concepts form the building blocks of grid trading and guide the decision-making process of traders and trading bots:
 
 * Grid Spacing: Grid spacing, often referred to as grid interval or step size, is a critical concept in grid trading. It defines the price levels at which buy and sell orders are placed. Traders determine the spacing based on market conditions, volatility, and their risk tolerance. A smaller grid spacing means more frequent trades, while a larger spacing leads to fewer trades but potentially larger price ranges for profit.
