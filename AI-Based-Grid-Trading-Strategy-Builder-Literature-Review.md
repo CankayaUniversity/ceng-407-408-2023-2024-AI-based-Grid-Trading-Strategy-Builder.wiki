@@ -18,7 +18,7 @@ The first spot market for trading shares was established in Amsterdam in the 17t
 
 Technological advances, globalization and the increase in capital movements have made spot markets more accessible. These developments increased the trading volume of investors in spot markets.
 
-###Technical Terms in the Spot Market
+### Technical Terms in the Spot Market
 * Spot Price: It is the instant buying and selling price of an asset.
 * Bid Price: It is the price that an investor who wants to buy an asset agrees to pay.
 * Ask Price: It is the price that an investor who wants to sell an asset agrees to buy.
