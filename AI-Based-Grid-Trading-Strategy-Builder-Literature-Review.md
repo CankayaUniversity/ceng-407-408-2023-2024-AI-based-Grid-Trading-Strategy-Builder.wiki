@@ -9,7 +9,7 @@
 ## Spot Markets
 Spot markets are markets where the buying or selling of financial assets takes place instantly at the latest price. Also known as the cash market.
 
-### Historical Evolution of Spot Markets
+#### Historical Evolution of Spot Markets
 Spot markets have a history dating back to ancient civilizations where people traded goods for immediate delivery. Commodities such as precious metals such as gold and silver, agricultural products, energy products and industrial metals are traded in spot markets. The foreign exchange market is also an important part of spot markets.
 
 The first spot market for trading shares was established in Amsterdam in the 17th century. The Amsterdam Stock Exchange was the world's first stock exchange to allow trading in stocks and bonds. Later, spot markets began to emerge in other financial centers.
@@ -26,7 +26,7 @@ Technological advances, globalization and the increase in capital movements have
 * **T+1, T+2, T+3:** Refers to post-transaction clearing periods. T+1 means that the settlement will take place one day after the day the transaction takes place, and T+2 means that the settlement will take place two days after the day the transaction takes place. 
 * **Settlement Date:** It refers to the date on which a transaction will be financially settled. 
 
-## Order Types
+### Order Types
 
 ### **Market Order**
 This order type determines the market price at which a share is currently traded (its current price). Market orders provide immediate buying and selling at the current price, but require liquidity to be executed. Investors generally prefer to place market orders if they want their transactions to be executed very quickly. Share prices are highly variable, positively or negatively, within seconds. Since the market price may be very variable in case of sudden price movements, your order may be executed at a price you do not want. There may be risks such as buying at a higher price or selling at a cheaper price.
