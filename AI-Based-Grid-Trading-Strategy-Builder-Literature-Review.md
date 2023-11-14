@@ -2,6 +2,16 @@
 
 ## Table Of Contents
 
+* [Abstract](3-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#abstract)
+* [Özet](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#özet)
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#introduction)
+* [Spot Markets](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#spot-markets)
+* [Derivatives Market](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#derivatives-market)
+* [Trading Indicators](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#trading-indicators)
+* [Algorithmic Trading](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#algorithmic-trading)
+* [Grid Trading](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#grid-trading)
+* [Tools](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#tools)
+
 ## Abstract
 
 This paper presents a comprehensive exploration of AI-based grid trading strategies within the context of financial markets, with a particular focus on cryptocurrency and futures markets. The study delves into the historical evolution of spot markets, the intricacies of order types, the emergence of crypto exchanges, and the transformative impact of decentralized finance (DeFi). Furthermore, it examines the dynamics of derivatives markets, emphasizing the interaction between cryptocurrencies and futures contracts. The paper elucidates the significance of perpetual futures in risk management and their pivotal role in cryptocurrency markets. Additionally, it investigates the historical development, types, applications, and limitations of trading indicators, shedding light on their effectiveness in algorithmic trading. The exploration culminates in an analysis of grid trading, delineating its key concepts, advantages, and disadvantages.
