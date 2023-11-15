@@ -436,10 +436,6 @@ While Java offers numerous advantages for building robust and secure trading app
 
 **2)	Extensive Standard Library and Frameworks:** C++ offers an extensive standard library and a variety of specialized frameworks for financial analysis and algorithmic trading. Libraries such as Boost and QuantLib provide a rich set of functionalities for mathematical computations, statistical analysis, and the implementation of advanced trading strategies, enhancing the system's analytical capabilities and trade execution efficiency.
 
-**3)	Versatility and System-Level Control:** C++'s system-level programming features and direct memory manipulation provide developers with unparalleled control over hardware resources and system-level operations. This capability is especially beneficial for optimizing resource utilization, minimizing latency, and fine-tuning the trading system's performance for real-time market analysis and high-frequency trading.
-
-**4)	Low-Level Hardware Interaction:** C++'s ability to interact directly with hardware components and its support for low-level programming enable the development of hardware-accelerated trading systems that can process market data and execute trades swiftly. Leveraging C++'s hardware interaction capabilities can result in high-throughput trading operations and efficient utilization of hardware resources.
-
 Despite its numerous advantages, C++ presents certain challenges that should be considered:
 
 **1)	 Complexity and Development Time:** C++'s complex syntax and memory management require meticulous attention to detail and advanced programming expertise. Developing and maintaining C++ applications may involve a longer development cycle compared to higher-level languages, emphasizing the importance of rigorous testing and code optimization practices.
