@@ -45,33 +45,33 @@ The first spot market for trading shares was established in Amsterdam in the 17t
 ## Derivatives Market
 #### Definition and Functioning of Future Markets
 
-Futures markets, also known as futures exchanges, are financial markets where standardized contracts for the future delivery of assets, such as commodities, financial instruments, or securities, are bought and sold. These contracts are binding agreements that obligate the parties involved to exchange the underlying asset at a predetermined price and date. Futures markets serve as a platform for hedgers and speculators to manage risk and make bets on future price movements.
-Futures markets typically consist of a central marketplace where contracts are traded. These markets have a standardized contract size, expiration date, and delivery method. Traders can enter into long (buy) or short (sell) positions in these contracts. The central marketplace provides transparency and liquidity by matching buyers and sellers. Various regulatory bodies oversee the operations to ensure fair and orderly trading.
+Futures markets, also known as futures exchanges, are financial markets where standardized contracts for the future delivery of assets, such as commodities, financial instruments, or securities, are bought and sold. These contracts are binding agreements that obligate the parties involved to exchange the underlying asset at a predetermined price and date. Futures markets serve as a platform for hedgers and speculators to manage risk and make bets on future price movements. [a1]
+Futures markets typically consist of a central marketplace where contracts are traded. These markets have a standardized contract size, expiration date, and delivery method. Traders can enter into long (buy) or short (sell) positions in these contracts. The central marketplace provides transparency and liquidity by matching buyers and sellers. Various regulatory bodies oversee the operations to ensure fair and orderly trading. [a2]
 
 #### Types of Futures Markets
 
 There are various types of futures markets, categorized based on the underlying assets they involve. Common types include agricultural futures, energy futures, financial futures, and interest rate futures. Each type has its own unique set of contracts and characteristics, tailored to the specific asset class.
 
 #### Interaction between Cryptocurrencies and Futures Contracts
-The interaction between cryptocurrencies and futures contracts represents the intersection of the digital asset space with traditional financial markets. Cryptocurrency futures allow traders to speculate on the future price of cryptocurrencies without owning the underlying assets, bringing the dynamics of cryptocurrencies into the established world of futures trading.
+The interaction between cryptocurrencies and futures contracts represents the intersection of the digital asset space with traditional financial markets. Cryptocurrency futures allow traders to speculate on the future price of cryptocurrencies without owning the underlying assets, bringing the dynamics of cryptocurrencies into the established world of futures trading. [a3]
 
 #### Creation of Crypto Futures and Why this Interaction is Important
-The creation of cryptocurrency futures is significant for various reasons. It provides market participants, including institutional investors, with a regulated and standardized way to gain exposure to the crypto market.
+The creation of cryptocurrency futures is significant for various reasons. It provides market participants, including institutional investors, with a regulated and standardized way to gain exposure to the crypto market. [a4]
 
 
 #### Definition of Option Markets
 
-Option markets are financial markets where participants trade financial instruments known as options. Options are derivatives that give the holder the right, but not the obligation, to buy (call option) or sell (put option) an underlying asset at a predetermined price (strike price) within a specified time frame (expiration date). These markets provide investors with opportunities to hedge risk, speculate on future price movements, and enhance portfolio management strategies.
+Option markets are financial markets where participants trade financial instruments known as options. Options are derivatives that give the holder the right, but not the obligation, to buy (call option) or sell (put option) an underlying asset at a predetermined price (strike price) within a specified time frame (expiration date). These markets provide investors with opportunities to hedge risk, speculate on future price movements, and enhance portfolio management strategies. [a5]
 
 #### Functioning of Option Markets
 
-The functioning of option markets involves the buying and selling of options. Market participants, including option buyers and sellers, create a market for these contracts. Option prices, known as premiums, are determined by factors such as the underlying asset's price, the strike price, time to expiration, implied volatility, and interest rates. Call options are typically used for bullish strategies, speculation on price increases, and hedging against short positions, while put options are employed for bearish strategies, speculation on price decreases, and hedging against long positions.
+The functioning of option markets involves the buying and selling of options. Market participants, including option buyers and sellers, create a market for these contracts. Option prices, known as premiums, are determined by factors such as the underlying asset's price, the strike price, time to expiration, implied volatility, and interest rates. Call options are typically used for bullish strategies, speculation on price increases, and hedging against short positions, while put options are employed for bearish strategies, speculation on price decreases, and hedging against long positions. 
 
 ### Perpetual Futures
 
 #### Fundamentals of Perpetual Futures
 
-Perpetual futures, often referred to as perpetual swaps, are a type of derivative financial instrument commonly used in cryptocurrency markets. These contracts are designed to track the price of an underlying asset, such as Bitcoin or Ethereum, and they allow traders to speculate on the future price movements of these assets without owning them. Perpetual futures contracts have distinct characteristics that set them apart from traditional futures contracts, making them a popular choice among cryptocurrency traders.
+Perpetual futures, often referred to as perpetual swaps, are a type of derivative financial instrument commonly used in cryptocurrency markets. These contracts are designed to track the price of an underlying asset, such as Bitcoin or Ethereum, and they allow traders to speculate on the future price movements of these assets without owning them. Perpetual futures contracts have distinct characteristics that set them apart from traditional futures contracts, making them a popular choice among cryptocurrency traders. [a6]
 
 #### How Perpetual Futures Work
 
@@ -436,25 +436,12 @@ xmlns="http://www.w3.org/TR/REC-html40">
 [10] | "Bollinger Bands," [Online]. Available: https://en.wikipedia.org/wiki/Bollinger_Bands. [Accessed October 2023].
 [11] | "Average true range," [Online]. Available: https://en.wikipedia.org/wiki/Average_true_range. [Accessed October 2023].
 [12] | "Stochastic oscillator," [Online]. Available: https://en.wikipedia.org/wiki/Stochastic_oscillator. [Accessed October 2023].
-[13] | J. C. Hull, "Options, Futures, and Other Derivatives," 10th ed., Pearson, 2017.
-[14] | R. W. Kolb, "Futures, Options, and Swaps," 5th ed., Wiley, 2015.
-[15] | Z. Bodie, A. Kane, ve A. J. Marcus, "Investments," 11th ed., McGraw-Hill Education, 2018.
-[16] | M. A. Peterson, "An Introduction to Derivative Securities, Financial Markets, and Risk Management," 1st ed., Wiley, 2014.
-[17] | B. B. Anderson ve R. J. Sweeney, "Futures Markets: Operations and Management," 2nd ed., CRC Press, 2008.
-[18] | A. M. Chisholm, "Handbook of Futures Markets: Commodity, Financial, Stock Index and Interest Rate Futures," John Wiley & Sons, 2019.
-[19] | L. Chen ve J. Cui, "Grid trading strategy on G10 currency pairs with daily data," Procedia Computer Science, cilt 83, ss. 785-791, 2016.
-[20] | I. O. Serban ve D. Dragan, "An Efficient Trading Strategy Based on..."
-[21] | CME Group, "Bitcoin Futures," https://www.cmegroup.com/trading/bitcoin-futures.html
-[22] | D. Yermack, "Corporate governance and blockchains," Review of Financial Studies, cilt 32, sayı 2, ss. 175-219, 2019.
-[23] | CBOE, "XBT-CBOE Bitcoin Futures," https://www.cboe.com/delayedquote/quote-table-download
-[24] | ErisX, "ErisX Digital," https://www.erisx.com/digital-innovations/
-[25] | C. Ma, L. Ouyang ve D. Gong, "Grid Trading Strategy on Technical and Statistical Indicators," in 2019 IEEE 4th Advanced Information Management, Communicates, Electronic and Automation Control Conference (IMCEC), 2019, ss. 2190-2195.
-[26] | L. G. McMillan, "Options as a strategic investment," Penguin, 2002.
-[27] | W. Chiu ve A. S. Hayes, "An Analysis of Crypto-Assets: Bitcoin Futures, "https://ssrn.com/abstract=3195066
-[28] | CME Group, "Introduction to Bitcoin Futures," https://www.cmegroup.com/education/bitcoin/
-[29] | H. Song ve S. Yam, "An Empirical Analysis of Cryptocurrency Perpetual Swaps," https://ssrn.com/abstract=3477270
-[30] | Binance Academy, "Introduction to Perpetual Futures Contracts," https://academy.binance.com/en/articles/introduction-to-perpetual-futures-contracts
-[31] | A. Darr, "A Comprehensive Guide to Perpetual Swaps: A New Derivative Product," Medium, https://medium.com/ledgerx/a-comprehensive-guide-to-perpetual-swaps-a-new-derivative-product-652e0e1d6a2d
+[a1] | J. C. Hull, "Options, Futures, and Other Derivatives," 10th ed., Pearson, 2017.
+[a2] | R. W. Kolb, "Futures, Options, and Swaps," 5th ed., Wiley, 2015.
+[a3] | B. B. Anderson ve R. J. Sweeney, "Futures Markets: Operations and Management," 2nd ed., CRC Press, 2008.
+[a4] | L. G. McMillan, "Options as a strategic investment," Penguin, 2002.
+[a5] | H. Song ve S. Yam, "An Empirical Analysis of Cryptocurrency Perpetual Swaps," https://ssrn.com/abstract=3477270
+[a6] | A. Darr, "A Comprehensive Guide to Perpetual Swaps: A New Derivative Product," Medium, https://medium.com/ledgerx/a-comprehensive-guide-to-perpetual-swaps-a-new-derivative-product-652e0e1d6a2d
 [32] | DevTeam. "Build a Crypto Trading Bot." DevTeam.Space. Available: https://www.devteam.space/blog/build-a-crypto-trading-bot/
 [33] | Shankar, Rakesh. "How to Code Your Own Algo Trading Robot." Investopedia. Available: https://www.investopedia.com/articles/active-trading/081315/how-code-your-own-algo-trading-robot.asp
 [34] | Financial Modelling & Algorithmic Trading. "How to Build a Trading Bot." YouTube. Available: https://www.youtube.com/watch?v=WcfKaZL4vpA
