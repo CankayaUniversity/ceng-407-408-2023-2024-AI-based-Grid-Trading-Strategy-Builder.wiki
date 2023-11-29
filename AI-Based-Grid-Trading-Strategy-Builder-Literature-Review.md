@@ -87,6 +87,7 @@ Unlike traditional futures contracts with fixed expiration dates, perpetual futu
 ##### 4. Risk Management:
 Risk management is a crucial aspect of trading perpetual futures. Given the high leverage that these contracts offer, traders can face substantial gains or losses in a short period. Effective risk management includes setting stop-loss orders, monitoring funding rates, and managing position sizes to avoid liquidation. Additionally, understanding the risks associated with market volatility and funding rate fluctuations is essential for traders to protect their capital effectively.
 
+## Orders
 ### Order Types
 
 #### **Market Order**
@@ -111,7 +112,7 @@ An order book is an electronic list of orders to buy and sell assets. It lists t
 * **Sell (Ask) Orders:** Sell orders are generally placed at a price above the current price of the asset.
 * **Order History:** This is the section that shows all transactions that took place in the past.
 
-### Crypto Exchanges
+## Crypto Exchanges
 Cryptocurrency exchanges are online platforms where digital assets can be bought and sold. These exchanges allow users to exchange different cryptocurrencies, buy cryptocurrencies in exchange for traditional currencies, or sell their cryptocurrencies to other users.
 
 ### History of Crypto Exchanges
