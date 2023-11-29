@@ -7,6 +7,8 @@
 * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#introduction)
 * [Spot Markets](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#spot-markets)
 * [Derivatives Market](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#derivatives-market)
+* [Orders](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#orders)
+* [Crypto Exchanges](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#crypto-exchanges)
 * [Trading Indicators](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#trading-indicators)
 * [Algorithmic Trading](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#algorithmic-trading)
 * [Grid Trading](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/AI-Based-Grid-Trading-Strategy-Builder-Literature-Review#grid-trading)
