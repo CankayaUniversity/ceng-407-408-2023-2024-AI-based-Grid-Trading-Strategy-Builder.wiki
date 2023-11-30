@@ -1,0 +1,1 @@
+https://corporatefinanceinstitute.com/resources/career-map/sell-side/capital-markets/spot-market/
