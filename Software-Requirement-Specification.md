@@ -107,19 +107,41 @@ The communication interfaces encompass the ways in which the system interacts wi
   * The system executes trades automatically based on user-generated strategies.
 
 #### 3.3 Non-Functional Requirements
-* Security:
-User data and API keys must be encrypted and securely stored.
-Authentication mechanisms should be robust to prevent unauthorized access.
-* Performance:
-The system should handle a large number of concurrent users.
-Response times for strategy generation and trade execution should be optimal.
-* Reliability:
-The system should minimize downtime for critical functions.
-Backup and recovery mechanisms should be in place.
-* Scalability:
-The architecture should allow for easy scalability to accommodate growing user demands.
-* Usability:
-The user interface should be user-friendly and accessible.
+##### 3.3.1 Security Requirements
+###### 3.3.1.1 Data Encryption
+User data, including personal details and API keys, must be encrypted using industry-standard cryptographic algorithms. The encryption protocols should ensure the confidentiality and integrity of sensitive information stored within the system.
+
+###### 3.3.1.2 Secure Storage
+The system must employ secure storage mechanisms to safeguard user data and API keys. Access controls and encryption should be applied to prevent unauthorized access or data breaches.
+
+###### 3.3.1.3 Authentication Mechanisms
+Robust authentication processes, such as two-factor authentication (2FA), should be implemented to ensure that only authorized users can access the system. This is crucial for preventing unauthorized activities and protecting user accounts.
+
+##### 3.3.2 Performance Requirements
+
+###### 3.3.2.1 Concurrent User Handling
+The system should be designed to efficiently handle a large number of concurrent users without compromising performance. This includes optimizing server resources, minimizing latency, and ensuring a seamless user experience even during peak usage periods.
+
+###### 3.3.2.2 Response Time Optimization
+The response times for critical functions, such as strategy generation and trade execution, should meet predefined benchmarks. The system must be responsive to user inputs, providing real-time feedback and maintaining an optimal user experience.
+
+##### 3.3.3 Reliability Requirements
+
+###### 3.3.3.1 Minimization of Downtime
+The system must strive to minimize downtime for critical functions. Regular maintenance and updates should be scheduled during non-peak hours to reduce the impact on users. In the event of planned downtime, users should be notified in advance.
+
+###### 3.3.3.2 Backup and Recovery
+A robust backup and recovery mechanism should be in place to safeguard against data loss or system failures. Regular backups of user data, configurations, and system states should be performed, and efficient recovery procedures should be documented and tested.
+
+##### 3.3.4 Scalability Requirements
+
+###### 3.3.4.1 System Architecture
+The system architecture must be designed for scalability to accommodate the anticipated growth in user demand. Scalability should be achieved through modular and extensible components, allowing for seamless integration of additional resources as needed.
+
+##### 3.3.5 Usability Requirements
+
+###### 3.3.5.1 User Interface Design
+The user interface should prioritize usability, ensuring that users can easily navigate the platform and access its features. Intuitive design principles, clear instructions, and helpful tooltips should be implemented to enhance the overall user experience.
 
 ### 4. Analysis-UML
 #### 4.1 Use Cases
