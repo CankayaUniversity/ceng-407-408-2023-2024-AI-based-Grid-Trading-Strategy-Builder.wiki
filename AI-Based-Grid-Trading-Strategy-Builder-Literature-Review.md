@@ -42,7 +42,7 @@ The first spot market for trading shares was established in Amsterdam in the 17t
 * **Marginal Buying/Selling:** It is a buying-selling transaction carried out at the current price of an asset. 
 * **Liquidity:** The degree to which an asset can be easily bought and sold in the spot market. 
 * **T+1, T+2, T+3:** Refers to post-transaction clearing periods. T+1 means that the settlement will take place one day after the day the transaction takes place, and T+2 means that the settlement will take place two days after the day the transaction takes place. 
-* **Settlement Date:** It refers to the date on which a transaction will be financially settled. 
+* **Settlement Date:** It refers to the date on which a transaction will be financially settled.[e1]
 
 ## Derivatives Market
 #### Definition and Functioning of Future Markets
@@ -105,14 +105,14 @@ This order type aims to minimize the risk of loss by adhering to trading strateg
 A stop limit order is similar to a stop order with a small difference. When the stop price condition is met, our buy-sell order becomes active not at the market price, but at the limit price we determine. Investors do not aim for the stock to continue uninterrupted when it reaches the stop price level, but for it to continue its previous movement after changing direction. As with a limit order, if the price of the stock does not reach the limit price level or cannot find enough buyers and sellers at that level, your limit order may not be executed.
 
 #### **Following Order**
-In this order type, the investor can sell the stock at the highest price or buy it at the lowest price. Your sell order follows the rising stock, and your buy order follows the falling stock. Thus, it aims to sell at the highest and buy at the lowest. If the price of the stock reverses the direction of earnings, the order remains fixed in place. Traders do not need to manually move the stop point. The point to be careful is not to set it too far or too close to the market price. Because if it is too far, there may be unnecessary losses; if it is too close, the transaction may be closed before making a profit.
+In this order type, the investor can sell the stock at the highest price or buy it at the lowest price. Your sell order follows the rising stock, and your buy order follows the falling stock. Thus, it aims to sell at the highest and buy at the lowest. If the price of the stock reverses the direction of earnings, the order remains fixed in place. Traders do not need to manually move the stop point. The point to be careful is not to set it too far or too close to the market price. Because if it is too far, there may be unnecessary losses; if it is too close, the transaction may be closed before making a profit. [e2]
 
 ### Order Books
-An order book is an electronic list of orders to buy and sell assets. It lists the prices buyers and sellers are willing to pay and how many orders were placed for a particular price. In other words, it is used to understand the market demand and price movements of a financial asset. It also increases market transparency. It is constantly updated simultaneously. It also provides a record of past transactions. Some participants may choose to remain anonymous. Order books are also known as “Continuous Book”.
+An order book is an electronic list of orders to buy and sell assets. It lists the prices buyers and sellers are willing to pay and how many orders were placed for a particular price. In other words, it is used to understand the market demand and price movements of a financial asset. It also increases market transparency. It is constantly updated simultaneously. It also provides a record of past transactions. Some participants may choose to remain anonymous. Order books are also known as “Continuous Book”.[e3]
 
 * **Buy (Bid) Orders:** Buy orders are placed at a price below the current price of the asset.
-* **Sell (Ask) Orders:** Sell orders are generally placed at a price above the current price of the asset.
-* **Order History:** This is the section that shows all transactions that took place in the past.
+* **Sell (Ask) Orders:** Sell orders are generally placed at a price above the current price of the asset. [e4]
+* **Order History:** This is the section that shows all transactions that took place in the past. 
 
 ## Crypto Exchanges
 Cryptocurrency exchanges are online platforms where digital assets can be bought and sold. These exchanges allow users to exchange different cryptocurrencies, buy cryptocurrencies in exchange for traditional currencies, or sell their cryptocurrencies to other users.
@@ -121,17 +121,17 @@ Cryptocurrency exchanges are online platforms where digital assets can be bought
 After Bitcoin emerged as the first cryptocurrency, platforms were required to trade them. In March 2010, the first cryptocurrency exchange, bitcoinmarket.com, appeared (it no longer exists). Following this, Mt.Gox was also released in July of the same year. Later, exchanges that were secure, user-friendly and included various cryptocurrencies were developed. Nowadays, there are many crypto exchanges and millions of investors trade on these platforms.
 
 ### Spot Markets in Crypto Exchange
-In spot markets, investors can exchange cryptocurrencies (Bitcoin, Ethereum, etc.) for other cryptocurrencies or traditional currencies. These transactions are carried out on cryptocurrency exchanges. These markets operate 24/7. They are known for their high volatility and liquidity.
+In spot markets, investors can exchange cryptocurrencies (Bitcoin, Ethereum, etc.) for other cryptocurrencies or traditional currencies. These transactions are carried out on cryptocurrency exchanges. These markets operate 24/7. They are known for their high volatility and liquidity. [e5]
 
 ### Decentralized Exchanges (DEX)
 Dex markets are similar to traditional exchanges but operate without a central intermediary. It allows investors to exchange crypto assets directly with each other. It does not store user funds, does not collect personal data about them and does not have servers. There is no authentication and no asset monitoring.
 
 ### Centralized Exchanges (CEX)
-CEX markets have a central intermediary. Represents traditional cryptocurrency exchanges. It allows investors to buy and sell their assets through a platform. Investors store their assets in the exchange's wallets. Popular CEX exchanges include Binance.
+CEX markets have a central intermediary. Represents traditional cryptocurrency exchanges. It allows investors to buy and sell their assets through a platform. Investors store their assets in the exchange's wallets. Popular CEX exchanges include Binance. [e6]
 
 ### Decentralized Finance (DeFI)
 It stands for decentralized finance. Instead of traditional finance, it is based on decentralized blockchain. DEFI includes elements such as cryptocurrencies, smart contracts and Decentralized Exchange (Dex) platforms.
-Investors use their assets in lending, borrowing, swapping, staking and other financial transactions through DeFI platforms.
+Investors use their assets in lending, borrowing, swapping, staking and other financial transactions through DeFI platforms. [e7]
 
 
 
