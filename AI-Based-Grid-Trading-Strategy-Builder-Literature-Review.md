@@ -423,7 +423,7 @@ ID | Reference
 [1] | C. Team, "Spot Market," [Online]. Available: https://corporatefinanceinstitute.com/resources/career-map/sell-side/capital-markets/spot-market/. [Accessed November 2023].
 [2] | J. C. Hull, "Options, Futures, and Other Derivatives," 10th ed., Pearson, 2017.
 [3] | R. W. Kolb, "Futures, Options, and Swaps," 5th ed., Wiley, 2015.
-[4] | B. B. Anderson ve R. J. Sweeney, "Futures Markets: Operations and Management," 2nd ed., CRC Press, 2008.
+[4] | R. W. Kolb,Futures, Options, and Swaps, 5th ed.Wiley, 2015.
 [5] | L. G. McMillan, "Options as a strategic investment," Penguin, 2002.
 [6] | H. Song ve S. Yam, "An Empirical Analysis of Cryptocurrency Perpetual Swaps," http://arno.uvt.nl/show.cgi?fid=161465
 [7] | H. Ayes, "Perpetual Futures: What They Are and How They Work," Medium, https://www.investopedia.com/what-are-perpetual-futures-7494870
