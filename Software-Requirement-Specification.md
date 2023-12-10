@@ -152,5 +152,195 @@ The user interface should prioritize usability, ensuring that users can easily n
 ### 4. Analysis-UML
 #### 4.1 Use Cases
 ##### 4.1.1 Use Case Diagrams
+![Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/images/use_cases.png?raw=true)
 ##### 4.1.2 Description of Use Cases
+###### Use Case 1: Register - User
+* Use Case ID: UC01
+* Use Case Name: Register
+* Description: Allows a user to register by providing necessary details such as username, email, and password.
+* Precondition: User is not registered.
+* Related Use Cases: Login the System (UC02)
+* Postcondition: User is registered, and an account is created.
+* Main Flow:
+    1. User navigates to the registration page.
+    2. User provides required information (username, email, password).
+    3. User submits the registration form.
+    4. System validates the information.
+    5. If valid, the system creates a new user account.
+    6. User receives a confirmation and can now log in.
+
+###### Use Case 2: Login the System - User
+* Use Case ID: UC02
+* Use Case Name: Login the System
+* Description: Allows a registered user to log in by providing valid credentials.
+* Precondition: User is registered.
+* Related Use Cases: Register (UC01)
+* Postcondition: User is authenticated and gains access to the system.
+* Main Flow:
+    1. User navigates to the login page.
+    2. User provides valid credentials (username, password).
+    3. System validates the credentials.
+    4. If valid, the system logs the user in.
+    5. User gains access to the system.
+
+###### Use Case 3: Account Settings - User
+* Use Case ID: UC03
+* Use Case Name: Account Settings
+* Description: Allows a logged-in user to modify account details and preferences.
+* Precondition: User is logged in.
+* Related Use Cases: None
+* Postcondition: Account settings are updated.
+* Main Flow:
+    1. User navigates to the account settings page.
+    2. User modifies desired account details.
+    3. User saves the changes.
+    4. System validates and updates the account settings.
+
+###### Use Case 4: Changing Membership Level - User
+* Use Case ID: UC04
+* Use Case Name: Changing Membership Level
+* Description: Allows a logged-in user to upgrade or downgrade their membership level by paying a fee.
+* Precondition: User is logged in.
+* Related Use Cases: None
+* Postcondition: Membership level is changed.
+* Main Flow:
+    1. User navigates to the membership level page.
+    2. User selects a new membership level and initiates payment.
+    3. System processes the payment.
+    4. If successful, the system updates the user's membership level.
+
+###### Use Case 5: Generating Grid Bot Strategy - User
+* Use Case ID: UC05
+* Use Case Name: Generating Grid Bot Strategy
+* Description: Allows a logged-in user to input parameters and generate a grid trading strategy.
+* Precondition: User is logged in.
+* Related Use Cases: Simulating Strategy (UC08)
+* Postcondition: Trading strategy is generated.
+* Main Flow:
+    1. User navigates to the strategy generation page.
+    2. User inputs parameters (currency pair, grid size).
+    3. User initiates the strategy generation.
+    4. System generates the trading strategy based on user inputs.
+
+###### Use Case 6: Importing Ready-Made Strategies - User
+* Use Case ID: UC06
+* Use Case Name: Importing Ready-Made Strategies
+* Description: Allows a logged-in user to import predefined trading strategies.
+* Precondition: User is logged in.
+* Related Use Cases: None
+* Postcondition: Imported strategy is added to the user's profile.
+* Main Flow:
+    1. User navigates to the strategy import page.
+    2. User selects a ready-made strategy file for import.
+    3. System validates and adds the strategy to the user's profile.
+
+###### Use Case 7: Exporting the Generated Strategies - User
+* Use Case ID: UC07
+* Use Case Name: Exporting the Generated Strategies
+* Description: Allows a logged-in user to export their generated trading strategies.
+* Precondition: User is logged in.
+* Related Use Cases: None
+* Postcondition: Trading strategy is exported.
+* Main Flow:
+    1. User navigates to the strategy export page.
+    2. User selects a generated strategy for export.
+    3. System exports the selected strategy in the desired format.
+
+###### Use Case 8: Simulating Strategy - User
+* Use Case ID: UC08
+* Use Case Name: Simulating Strategy
+* Description: Allows a user to simulate the performance of their trading strategy.
+* Precondition: User has a generated trading strategy.
+* Related Use Cases: Running the Strategy as a Bot (UC09)
+* Postcondition: Simulation results are displayed.
+* Main Flow:
+    1. User navigates to the strategy simulation page.
+    2. User selects a generated strategy for simulation.
+    3. System simulates the performance based on historical data.
+    4. Simulation results are presented to the user.
+
+###### Use Case 9: Running the Strategy as a Bot - User
+* Use Case ID: UC09
+* Use Case Name: Running the Strategy as a Bot
+* Description: Allows a user to activate their trading strategy to run automatically on the Binance exchange.
+* Precondition: User has a generated and simulated trading strategy.
+* Related Use Cases: Pausing/Ending Running Bots (UC10)
+* Postcondition: Trading bot is running on the Binance exchange.
+* Main Flow:
+    1. User navigates to the bot activation page.
+    2. User selects a simulated strategy for activation.
+    3. User provides Binance API key and secret.
+    4. System verifies the API key and secret.
+    5. If valid, the system activates the trading bot.
+
+###### Use Case 10: Pausing/Ending Running Bots - User
+* Use Case ID: UC10
+* Use Case Name: Pausing/Ending Running Bots
+* Description: Allows a user to pause or end the execution of their running trading bots.
+* Precondition: User has a running trading bot.
+* Related Use Cases: Running the Strategy as a Bot (UC09)
+* Postcondition: Trading bot is paused or ended.
+* Main Flow:
+    1. User navigates to the running bots management page.
+    2. User selects a running bot.
+    3. User chooses to pause or end the selected bot.
+    4. System processes the user's choice.
+
+###### Use Case 11: System Management - System Administrator
+* Use Case ID: UC11
+* Use Case Name: System Management
+* Description: This use case allows system administrators to manage overall system functionality, ensuring efficient control over critical parameters.
+* Precondition: Administrator is authenticated.
+* Related Use Cases: User Settings Management (UC12)
+* Postcondition: The administrator is authenticated with the required privileges.
+* Main Flow:
+    1. Administrator logs into the system using valid credentials.
+    2. Once authenticated, the administrator navigates to the system management page.
+    3. The administrator reviews and modifies system settings based on predefined parameters.
+    4. Upon completing the modifications, the system validates and updates the settings.
+    5. The changes are applied, and the system notifies the administrator of the successful update.
+
+###### Use Case 12: User Settings Management - System Administrator
+* Use Case ID: UC12
+* Use Case Name: User Settings Management
+* Description: This use case enables system administrators to manage individual user settings, providing granular control over user-specific configurations.
+* Precondition: Administrator is authenticated.
+* Related Use Cases: System Management (UC11)
+* Postcondition: The administrator is authenticated with the necessary privileges.
+* Main Flow:
+    1. Administrator logs into the system using valid credentials.
+    2. Administrator navigates to the user settings management page.
+    3. Administrator selects a user and modifies settings.
+    4. System updates and applies the changes.
+
+###### Use Case 13: Extracting Candle Chart Data - Time
+* Use Case ID: UC13
+* Use Case Name: Extracting Candle Chart Data
+* Description: A scheduled batch job regularly extracts candle chart data from Binance and updates it in the system to ensure the availability of the latest market information for strategy generation and simulation.
+* Precondition: None
+* Related Use Cases: Generating Grid Bot Strategy (UC05), Simulating Strategy (UC08)
+* Postcondition: Candle chart data is updated in the system.
+* Main Flow:
+    1. The batch job is scheduled to run at predefined intervals.
+    2. The system initiates the batch job to extract candle chart data from Binance.
+    3. The batch job retrieves the latest market data for specified currency pairs.
+    4. Extracted data is processed and updated in the system's database.
+    5. The system logs the completion of the batch job.
+
 #### 4.2 Functional Modeling (DFD)
+
+##### 4.2.1 Context Diagram (DFD Level - 0)
+![Context Diagram (DFD Level - 0)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/images/dfd_0.png?raw=true)
+
+##### 4.2.2 DFD Level - 1
+![DFD Level - 1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/images/dfd_1.png?raw=true)
+
+##### 4.2.3 DFD Level - 2
+###### 4.2.3.1 User DFD Level - 2
+![User DFD Level - 2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/images/dfd_2_user.png?raw=true)
+
+###### 4.2.3.2 System Administrator DFD Level - 2
+![System Administrator DFD Level - 2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/images/dfd_2_admin.png?raw=true)
+
+### 5. Conclusion
+In conclusion, this Software Requirements Specification (SRS) document delineates the comprehensive requirements for the development of the "AI-Based Grid Trading Strategy Builder" software. The document outlines user and system administrator use cases, encapsulating critical functionalities such as user registration, account management, strategy generation, and trading bot operations. The inclusion of a batch job for regularly updating candle chart data from Binance enhances the system's capability to provide users with accurate and current market information. Additionally, the document incorporates Data Flow Diagrams (DFD) to visually represent the flow of information within the system. These diagrams, coupled with detailed use case descriptions, serve as valuable resources for the development team, ensuring a clear understanding of system functionality and interactions. This SRS lays a robust foundation for the successful implementation of the AI-based grid trading software, facilitating efficient communication between stakeholders and guiding the development process.
