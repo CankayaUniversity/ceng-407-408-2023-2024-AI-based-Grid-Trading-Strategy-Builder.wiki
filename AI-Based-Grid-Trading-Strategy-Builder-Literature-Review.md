@@ -426,7 +426,7 @@ ID | Reference
 [4] | B. B. Anderson ve R. J. Sweeney, "Futures Markets: Operations and Management," 2nd ed., CRC Press, 2008.
 [5] | L. G. McMillan, "Options as a strategic investment," Penguin, 2002.
 [6] | H. Song ve S. Yam, "An Empirical Analysis of Cryptocurrency Perpetual Swaps," http://arno.uvt.nl/show.cgi?fid=161465
-[7] | H. Ayes, "Perpetual Futures: What They Are and How They Work," Medium, https://medium.com/ledgerx/a-comprehensive-guide-to-perpetual-swaps-a-new-derivative-product-652e0e1d6a2d
+[7] | H. Ayes, "Perpetual Futures: What They Are and How They Work," Medium, https://www.investopedia.com/what-are-perpetual-futures-7494870
 [8] | Wikipedia, "Order (exchange)," [Online]. Available: https://en.wikipedia.org/wiki/Order_(exchange). [Accessed November 2023].
 [9] | Wikipedia, "Order Book," [Online]. Available: https://en.wikipedia.org/wiki/Order_book. [Accessed November 2023].
 [10] | Wikipedia, "Cryptocurrency exchange," [Online]. Available: https://en.wikipedia.org/wiki/Cryptocurrency_exchange. [Accessed November 2023].
