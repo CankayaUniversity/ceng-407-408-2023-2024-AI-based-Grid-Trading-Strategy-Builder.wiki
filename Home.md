@@ -25,6 +25,8 @@ Welcome to the ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder wik
 
 ## Project Web Page
 
+[Project Web Page](https://cankayauniversity.github.io/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/)
+
 ## Software Requirement Specification
 
 [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/Software-Requirement-Specification)
