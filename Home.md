@@ -4,7 +4,7 @@ Welcome to the ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder wik
 
 ## Advisor
 ***
-* [Dr. Faris Serdar Taşel](http://www.cankaya.edu.tr/arama/cv_en/LecturerFarisSerdarTAŞEL.html)
+* [Dr. Faris Serdar Taşel](https://www.cankaya.edu.tr/arama/cv/Dr.Öğr.ÜyesiFarisSerdarTAŞEL.html)
 
 ## Team Members
 ***
