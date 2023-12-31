@@ -74,6 +74,7 @@ In the AI-Based Grid Trading Strategy Builder project, system decomposition play
 9. **Logging and Monitoring:** Tracks system performance, user activities, and potential errors for maintenance and optimization.
 
 #### 3.2.2. Class Diagram
+![class-diagram](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/sdd/class-diagram.png?raw=true)
 ### 3.3. System Modeling
 #### 3.3.1. Activity Diagrams
 ##### 3.3.1.1. Register Activity Diagram
