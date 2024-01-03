@@ -34,6 +34,31 @@ A critical component of the system is its integration with Binance's trading API
 
 At the heart of the system is the AI module, employing genetic algorithms to analyze historical market data. This module is designed to identify and optimize the most profitable trading strategies, tailored to user preferences and market conditions.
 
+Pseudocode for a genetic algorithm to optimize grid trading strategies:
+
+1. Initialize:
+    - Input: candle_chart_data, user_defined_time_period, parameter_ranges
+    - Split candle_chart_data into segments of length user_defined_time_period
+    - Generate initial population of grid strategies within parameter_ranges
+
+2. Evaluate:
+    - For each strategy in population:
+        - Calculate performance over each chart segment
+        - Average these performances to get strategy's score
+
+3. Evolution Loop:
+    - While improvement is observed over last N generations:
+        - Select parent strategies based on their scores (consider diversity)
+        - Perform crossover and mutation to create new strategies
+        - Evaluate new population using step 2
+
+4. Termination:
+    - If no improvement over last N generations, exit loop
+
+5. Output:
+    - Return the highest scoring strategy from the final population
+
+
 #### 2.1.4. Scalability and Performance
 
 The design accommodates scalability, capable of handling an increasing number of users and data volume without compromising performance. Cloud-based infrastructure and efficient algorithmic implementations are key considerations to achieve this.
