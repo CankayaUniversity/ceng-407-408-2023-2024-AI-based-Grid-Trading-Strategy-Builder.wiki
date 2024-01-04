@@ -1,1 +1,1 @@
-[Project Report(CENG407)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/8dee70e4782c7fe3927ef1589c5f41e379b5332d/documents/project-report-202301.pdf)
+[Project Report(CENG407)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/8c8a69f5ddd22d516ac472fc15f7dc9bf81f4003/documents/project-report-202301.pdf)
