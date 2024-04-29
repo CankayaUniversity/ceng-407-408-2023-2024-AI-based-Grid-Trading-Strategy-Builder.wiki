@@ -37,3 +37,5 @@ Welcome to the ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder wik
 
 ## Project Report (CENG407)
 [Project Report(CENG407)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/wiki/Project-Report(CENG407))
+## Project Test Plan
+[ceng408_testplan.pdf](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/files/15147365/ceng408_testplan.pdf)
