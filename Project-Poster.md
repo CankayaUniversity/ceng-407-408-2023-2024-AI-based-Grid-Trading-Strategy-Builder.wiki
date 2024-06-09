@@ -1,0 +1,1 @@
+[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Grid-Trading-Strategy-Builder/blob/main/documents/project-poster-202301.pdf)
